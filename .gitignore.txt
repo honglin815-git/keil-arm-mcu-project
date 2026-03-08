@@ -1,0 +1,18 @@
+# Keil
+*.uvoptx
+*.bak
+*.dep
+*.plg
+*.htm
+*.map
+*.lst
+*.o
+*.d
+*.crf
+*.axf
+*.elf
+*.hex
+
+Objects/
+Listings/
+Output/
